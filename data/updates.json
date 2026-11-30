@@ -1,5 +1,38 @@
 [
   {
+    "id": "ec_mdr_guidance_fcd05c3457ba",
+    "country": "EU",
+    "doctype": "guidance",
+    "title": "MDCG 2026-7 — Guidance on Technical Documentation Assessment Report and PSUR evaluation for Eudamed (MDR)",
+    "summary": "",
+    "link": "https://health.ec.europa.eu/document/download/311ef51e-b9bf-4cea-9f20-2c1d58cae6d9_en?filename=mdcg_2026-7_en.pdf",
+    "date": "November 2026",
+    "detected_at": "2026-11-30T05:23:20.670212+00:00",
+    "unread": true
+  },
+  {
+    "id": "fda_fr_47ffc6886fc6",
+    "country": "US",
+    "doctype": "guidance",
+    "title": "Medical Devices; Gastroenterology-Urology Devices; Classification of the Gastrointestinal Capsule Endoscopy Analysis Software Device",
+    "summary": "The Food and Drug Administration (FDA) is classifying the gastrointestinal capsule endoscopy analysis software device into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the ",
+    "link": "https://www.federalregister.gov/documents/2026/11/30/2026-24213/medical-devices-gastroenterology-urology-devices-classification-of-the-gastrointestinal-capsule",
+    "date": "2026-11-30",
+    "detected_at": "2026-11-30T05:23:20.670212+00:00",
+    "unread": true
+  },
+  {
+    "id": "fda_fr_38223696beb7",
+    "country": "US",
+    "doctype": "guidance",
+    "title": "Medical Devices; Radiology Devices; Classification of the Post-Ablation Tissue Response Prediction Software",
+    "summary": "The Food and Drug Administration (FDA) is classifying the post-ablation tissue response prediction software into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the post-ablat",
+    "link": "https://www.federalregister.gov/documents/2026/11/30/2026-24214/medical-devices-radiology-devices-classification-of-the-post-ablation-tissue-response-prediction",
+    "date": "2026-11-30",
+    "detected_at": "2026-11-30T05:23:20.670212+00:00",
+    "unread": true
+  },
+  {
     "id": "fda_fr_639cbd7ff12d",
     "country": "US",
     "doctype": "guidance",
@@ -2163,39 +2196,6 @@
     "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance titled \"Patient-Matched Guides for Orthopedic Implants.\" This guidance document provides recommendations regarding information that should be included in regulatory submissions for patient-matched gui",
     "link": "https://www.federalregister.gov/documents/2026/05/07/2026-09023/patient-matched-guides-for-orthopedic-implants-guidance-for-industry-and-food-and-drug",
     "date": "2026-05-07",
-    "detected_at": "2026-06-05T06:09:35.661859+00:00",
-    "unread": true
-  },
-  {
-    "id": "fda_fr_01eb2a747ab5",
-    "country": "US",
-    "doctype": "guidance",
-    "title": "Advisory Committee; Blood Products Advisory Committee; Renewal",
-    "summary": "The Food and Drug Administration (FDA) is announcing the renewal of the Blood Products Advisory Committee by the Commissioner of Food and Drugs (the Commissioner). The Commissioner has determined that it is in the public interest to renew the Blood Products Advisory Committee for an additional 2 yea",
-    "link": "https://www.federalregister.gov/documents/2026/05/07/2026-09108/advisory-committee-blood-products-advisory-committee-renewal",
-    "date": "2026-05-07",
-    "detected_at": "2026-06-05T06:09:35.661859+00:00",
-    "unread": true
-  },
-  {
-    "id": "fda_fr_bf7baf76a424",
-    "country": "US",
-    "doctype": "guidance",
-    "title": "Medical Devices; Obstetrical and Gynecological Devices; Classification of the External Condom for Anal Intercourse or Vaginal Intercourse",
-    "summary": "The Food and Drug Administration (FDA) is classifying the external condom for anal intercourse or vaginal intercourse into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the ",
-    "link": "https://www.federalregister.gov/documents/2026/05/08/2026-09152/medical-devices-obstetrical-and-gynecological-devices-classification-of-the-external-condom-for-anal",
-    "date": "2026-05-08",
-    "detected_at": "2026-06-05T06:09:35.661859+00:00",
-    "unread": true
-  },
-  {
-    "id": "fda_fr_113a08794935",
-    "country": "US",
-    "doctype": "guidance",
-    "title": "Medical Devices; Immunology and Microbiology Devices; Classification of the Device To Detect and Identify Microorganism Nucleic Acids and Resistance Markers From Patients With Suspected Orthopedic Infection",
-    "summary": "The Food and Drug Administration (FDA) is classifying the device to detect and identify microorganism nucleic acids and resistance markers from patients with suspected orthopedic infection into class II (special controls). The special controls that apply to the device type are identified in this ord",
-    "link": "https://www.federalregister.gov/documents/2026/05/12/2026-09335/medical-devices-immunology-and-microbiology-devices-classification-of-the-device-to-detect-and",
-    "date": "2026-05-12",
     "detected_at": "2026-06-05T06:09:35.661859+00:00",
     "unread": true
   }
