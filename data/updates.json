@@ -1,5 +1,27 @@
 [
   {
+    "id": "fda_fr_35a1d7b95b96",
+    "country": "US",
+    "doctype": "guidance",
+    "title": "Medical Devices; Radiology Devices; Classification of the Radiology Software for Opportunistic Evaluation of Low Bone Mineral Density",
+    "summary": "The Food and Drug Administration (FDA) is classifying the radiology software for opportunistic evaluation of low bone mineral density into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classi",
+    "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24391/medical-devices-radiology-devices-classification-of-the-radiology-software-for-opportunistic",
+    "date": "2026-12-02",
+    "detected_at": "2026-12-07T05:26:50.741512+00:00",
+    "unread": true
+  },
+  {
+    "id": "fda_fr_1037f078d4b9",
+    "country": "US",
+    "doctype": "guidance",
+    "title": "Medical Devices; Exemption From Premarket Notification: Sunlamp Products Using Light-Emitting Diode (LED) Ultraviolet Light Sources for Aesthetic Tanning",
+    "summary": "The Food and Drug Administration (FDA) is announcing that it has received a petition requesting partial exemption from the premarket notification requirements for certain sunlamp products. Specifically, the petition requests exemption from the premarket notification requirements for sunlamp products",
+    "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24393/medical-devices-exemption-from-premarket-notification-sunlamp-products-using-light-emitting-diode",
+    "date": "2026-12-02",
+    "detected_at": "2026-12-07T05:26:50.741512+00:00",
+    "unread": true
+  },
+  {
     "id": "ec_mdr_guidance_fcd05c3457ba",
     "country": "EU",
     "doctype": "guidance",
@@ -2174,28 +2196,6 @@
     "summary": "The Food and Drug Administration (FDA) is classifying the circulating tumor cell enrichment device into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the circulating tumor c",
     "link": "https://www.federalregister.gov/documents/2026/05/06/2026-08812/medical-devices-immunology-and-microbiology-devices-classification-of-the-circulating-tumor-cell",
     "date": "2026-05-06",
-    "detected_at": "2026-06-05T06:09:35.661859+00:00",
-    "unread": true
-  },
-  {
-    "id": "fda_fr_68e40b959dc1",
-    "country": "US",
-    "doctype": "guidance",
-    "title": "Medical Devices; Ophthalmic Devices; Classification of the Corneal Storage Medium With Preservatives Including Antifungals",
-    "summary": "The Food and Drug Administration (FDA) is classifying the corneal storage medium with preservatives including antifungals into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of ",
-    "link": "https://www.federalregister.gov/documents/2026/05/06/2026-08813/medical-devices-ophthalmic-devices-classification-of-the-corneal-storage-medium-with-preservatives",
-    "date": "2026-05-06",
-    "detected_at": "2026-06-05T06:09:35.661859+00:00",
-    "unread": true
-  },
-  {
-    "id": "fda_fr_ca871f15ec43",
-    "country": "US",
-    "doctype": "guidance",
-    "title": "Patient-Matched Guides for Orthopedic Implants; Guidance for Industry and Food and Drug Administration Staff; Availability",
-    "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance titled \"Patient-Matched Guides for Orthopedic Implants.\" This guidance document provides recommendations regarding information that should be included in regulatory submissions for patient-matched gui",
-    "link": "https://www.federalregister.gov/documents/2026/05/07/2026-09023/patient-matched-guides-for-orthopedic-implants-guidance-for-industry-and-food-and-drug",
-    "date": "2026-05-07",
     "detected_at": "2026-06-05T06:09:35.661859+00:00",
     "unread": true
   }
