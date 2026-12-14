@@ -1,5 +1,27 @@
 [
   {
+    "id": "fda_fr_685ae9889384",
+    "country": "US",
+    "doctype": "guidance",
+    "title": "Medical Devices; General Hospital and Personal Use Devices; Classification of the Software Device To Aid in the Prediction or Diagnosis of Sepsis",
+    "summary": "The Food and Drug Administration (FDA) is classifying the software device to aid in the prediction or diagnosis of sepsis into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of ",
+    "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24980/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-software-device-to",
+    "date": "2026-12-09",
+    "detected_at": "2026-12-14T11:45:08.767705+00:00",
+    "unread": true
+  },
+  {
+    "id": "fda_fr_13327c1776d1",
+    "country": "US",
+    "doctype": "guidance",
+    "title": "Medical Devices; General Hospital and Personal Use Devices; Classification of the Body Temperature Sensing Software",
+    "summary": "The Food and Drug Administration (FDA) is classifying the body temperature sensing software into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the body temperature sensing s",
+    "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24984/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-body-temperature",
+    "date": "2026-12-09",
+    "detected_at": "2026-12-14T11:45:08.767705+00:00",
+    "unread": true
+  },
+  {
     "id": "fda_fr_35a1d7b95b96",
     "country": "US",
     "doctype": "guidance",
@@ -2174,28 +2196,6 @@
     "summary": "The Food and Drug Administration (FDA, the Agency, or we) is evaluating substances that have been nominated for inclusion on a list of bulk drug substances (active pharmaceutical ingredients) for which there is a clinical need for outsourcing facilities to use in compounding (the 503B Bulks List). T",
     "link": "https://www.federalregister.gov/documents/2026/05/01/2026-08552/list-of-bulk-drug-substances-for-which-there-is-a-clinical-need-under-section-503b-of-the-federal",
     "date": "2026-05-01",
-    "detected_at": "2026-06-05T06:09:35.661859+00:00",
-    "unread": true
-  },
-  {
-    "id": "fda_fr_faeb1e4e988f",
-    "country": "US",
-    "doctype": "guidance",
-    "title": "Medical Devices; Immunology and Microbiology Devices; Classification of the Device To Preserve and Stabilize Relative Abundances of Microbial Nucleic Acids in Clinical Samples",
-    "summary": "The Food and Drug Administration (FDA) is classifying the device to preserve and stabilize relative abundances of microbial nucleic acids in clinical samples into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codi",
-    "link": "https://www.federalregister.gov/documents/2026/05/06/2026-08811/medical-devices-immunology-and-microbiology-devices-classification-of-the-device-to-preserve-and",
-    "date": "2026-05-06",
-    "detected_at": "2026-06-05T06:09:35.661859+00:00",
-    "unread": true
-  },
-  {
-    "id": "fda_fr_ea126c315666",
-    "country": "US",
-    "doctype": "guidance",
-    "title": "Medical Devices; Immunology and Microbiology Devices; Classification of the Circulating Tumor Cell Enrichment Device",
-    "summary": "The Food and Drug Administration (FDA) is classifying the circulating tumor cell enrichment device into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the circulating tumor c",
-    "link": "https://www.federalregister.gov/documents/2026/05/06/2026-08812/medical-devices-immunology-and-microbiology-devices-classification-of-the-circulating-tumor-cell",
-    "date": "2026-05-06",
     "detected_at": "2026-06-05T06:09:35.661859+00:00",
     "unread": true
   }
