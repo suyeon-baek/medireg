@@ -1404,6 +1404,18 @@ function loadMonitorConfig() {} // 모니터링 기능 삭제됨
 // 크롤링된 최신 업데이트를 대시보드에 자동 반영합니다.
 const DATA_BASE = '../data';
 
+const MONTH_EN = ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];
+
+// 출처마다 다른 날짜 표기를 'YYYY-MM'으로 통일
+// '2026-12-02' → '2026-12', 'December 2023' → '2023-12'
+function toYearMonth(date) {
+  const s = date || '';
+  if (/^\d{4}-\d{2}/.test(s)) return s.slice(0, 7);
+  const m = /([A-Za-z]{3})[A-Za-z]*\s*(?:\d{1,2},\s*)?(\d{4})/.exec(s);
+  const month = m ? MONTH_EN.indexOf(m[1].toLowerCase()) + 1 : 0;
+  return month ? `${m[2]}-${String(month).padStart(2, '0')}` : s;
+}
+
 function genCrawlSummary(item) {
   const title = (item.title || item.name || '').toLowerCase();
   const country = item.country || '';
@@ -1523,7 +1535,7 @@ async function fetchLiveData() {
           doctype: dtype,
           type: DOCTYPE_TYPE[dtype] || '기타',
           name: item.title || '(제목 없음)',
-          version: item.date ? item.date.slice(0,7) : '',
+          version: toYearMonth(item.date),
           phase: '',
           summary: (item.summary && item.summary.length > 30) ? item.summary : genCrawlSummary({title:item.title,country:item.country,doctype:dtype}),
           detail: '',

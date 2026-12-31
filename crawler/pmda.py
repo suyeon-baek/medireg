@@ -2,6 +2,7 @@
 import json
 import hashlib
 import logging
+import re
 from datetime import datetime
 from urllib.parse import urljoin
 import requests
@@ -35,9 +36,22 @@ def _hash(text: str) -> str:
     return hashlib.sha256(text.encode()).hexdigest()[:12]
 
 
+def _parse_date(text: str) -> str:
+    """'July 31, 2017 PSEHB …' → '2017-07-31', 'August, 2024' → '2024-08', 날짜가 없으면 ''"""
+    m = re.match(r"([A-Z][a-z]+)\s*(\d{1,2})?,\s*(\d{4})", text)
+    if not m:
+        return ""
+    try:
+        month = datetime.strptime(m.group(1), "%B").month
+    except ValueError:
+        return ""
+    day = f"-{int(m.group(2)):02d}" if m.group(2) else ""
+    return f"{m.group(3)}-{month:02d}{day}"
+
+
 def _parse_pmda(html: str, source_id: str, base_url: str) -> list[dict]:
     """PMDA 영문 의료기기 규제정보 페이지 파싱
-    구조: div.inner.editor > ul > li > a (제목) + 인접 p.ml20 (날짜)
+    구조: div.inner.editor > ul > li > a (제목) + ul 다음 p.ml20 (날짜)
     """
     soup = BeautifulSoup(html, "html.parser")
     items = []
@@ -55,7 +69,6 @@ def _parse_pmda(html: str, source_id: str, base_url: str) -> list[dict]:
 
         title = a.get_text(strip=True)
         # 파일 크기 표시 제거 "[1.2MB]"
-        import re
         title = re.sub(r"\s*\[\d+[\d.]*\s*(KB|MB|GB)?\]\s*", "", title, flags=re.I).strip()
 
         if not title or len(title) < 5:
@@ -65,11 +78,11 @@ def _parse_pmda(html: str, source_id: str, base_url: str) -> list[dict]:
         if href and not href.startswith("http"):
             href = urljoin(BASE, href)
 
-        # 날짜: li 다음 형제 p.ml20
+        # 날짜: li를 감싼 ul 다음의 p.ml20
         date_str = ""
-        next_el = li.find_next_sibling()
+        next_el = li.find_next_sibling() or li.parent.find_next_sibling()
         if next_el and next_el.name == "p":
-            date_str = next_el.get_text(strip=True)[:50]
+            date_str = _parse_date(next_el.get_text(" ", strip=True))
 
         key = _hash(title)
         if key in seen:
@@ -84,7 +97,7 @@ def _parse_pmda(html: str, source_id: str, base_url: str) -> list[dict]:
             "title": title,
             "summary": "",
             "link": href,
-            "date": "",
+            "date": date_str,
             "crawled_at": datetime.utcnow().isoformat(),
         })
 

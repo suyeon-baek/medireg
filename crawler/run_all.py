@@ -108,6 +108,12 @@ def run():
     if not isinstance(updates, list):
         updates = []
 
+    # 이전 수집에서 날짜를 읽지 못한 항목은 이번에 읽은 날짜로 채운다
+    dates = {item["id"]: item["date"] for item in all_items if item.get("date")}
+    for update in updates:
+        if not update.get("date"):
+            update["date"] = dates.get(update["id"], "")
+
     for item in new_items:
         updates.insert(0, {
             "id": item["id"],
